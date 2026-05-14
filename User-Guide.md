@@ -8,9 +8,9 @@ This guide provides a quick-reference of button combos and menus specific to the
 ## Pattern Play
 In normal Pattern Play mode, the NORMAL MODE LED will be lit up solid, and the currently selected pattern LED flashes in sync with the tempo.
 
-Switch patterns using the 8 pattern selector keys, and the A/B buttons to switch sections.
+* Switch patterns using the 8 pattern selector keys, and the A/B buttons to switch sections.
 
-If you switch patterns while the clock is running, the sequencer will wait until the end of the current pattern to change. The next queued pattern LED will appear solid, while the current pattern LED is flashing.
+_Clocked Pattern Change_: If you switch patterns while the clock is running, the sequencer will wait until the end of the current pattern to change. The next queued pattern LED will appear solid, while the current pattern LED is flashing.
 
 ## Pattern Write
 In Write Mode, you can modify the current pattern in several ways. The familiar 303 sequencer programming functions are here:
@@ -21,23 +21,37 @@ In Write Mode, you can modify the current pattern in several ways. The familiar 
 * Press FUNCTION to exit either PITCH or TIME mode.
 * Press TAP or BACK to advance the sequence with the clock stopped; hold to make edits in PITCH or TIME mode.
 
+There are currently two actions for generating random patterns:
+* Hold CLEAR + press PITCH - fill all pitch steps with random data
+* Hold CLEAR + press TIME - fill all time steps with random data
+
+After randomizing, you can use live-edits to refine the pattern in each mode...
+
 ### TIME Mode
 For Time steps, the 3 familiar options are here: DOWN=Note, UP=Tie, and ACCENT=Rest
 There is also a 4th option: SLIDE=Ratchet, which acts like a Note, but retriggered as a fast triplet.
 
-* Hold CLEAR + press DOWN (Note) to reset all steps to Rests.
-* Hold CLEAR + press UP (Tie) to change all Ties to Rests.
-* Hold CLEAR + press ACCENT (Rest) to change all Rests to Notes.
-* Hold CLEAR + press SLIDE (Ratchet) to change all Ratchets to Notes.
+* Press DOWN - Enter a Note step and advance
+* Press UP - Enter a Tie step and advance
+* Press ACCENT - Enter a Rest step and advance
+* Press SLIDE - Enter a Ratchet step and advance
+
+With the clock stopped, holding TAP enables you to edit a specific step. With the clock running, you can edit steps in real time.
+
+There are a few ways to clear or reset certain steps:
+* Hold CLEAR + press DOWN (Note) - change all steps to Rests, clearing the pattern.
+* Hold CLEAR + press UP (Tie) - change all Ties to Rests.
+* Hold CLEAR + press ACCENT (Rest) - change all Rests to Notes.
+* Hold CLEAR + press SLIDE (Ratchet) - change all Ratchets to Notes.
 
 ### PITCH Mode
 Use the 13 pitch keys to enter notes, optionally holding DOWN/UP/ACCENT/SLIDE for modifiers.
 
-* Hold CLEAR + press ACCENT to clear all accents in the pattern.
-* Hold CLEAR + press SLIDE to clear all slides in the pattern.
+As with TIME mode, you can hold TAP to edit steps with the clock stopped, or make live edits with the clock running.
 
-### Live Edit
-If the clock is running in Pattern Write mode, you can make edits while the pattern is playing. Enter either PITCH or TIME mode, and use the keys to punch in new pitches; modify octaves, accents, and slides; or change Time steps.
+To reset certain flags for the whole pattern:
+* Hold CLEAR + press ACCENT to clear all Accents in the pattern.
+* Hold CLEAR + press SLIDE to clear all Slides in the pattern.
 
 ## Track Play / Write
 You can compose chains of patterns in either Track Play or Write mode. They will only be saved in Write Mode (or if you switch to Write Mode and back after making edits).
@@ -60,7 +74,7 @@ Hold FUNCTION + press CLEAR for the global config menu. Each of the 8 pattern se
 3. MIDI Note Send (not yet implemented)
 4. MIDI Clock Send
 5. MIDI Program Change Receive
-6. MIDI Program Change Send
+6. MIDI Program Change Send (not yet implemented)
 7. (unused)
 8. (unused)
 

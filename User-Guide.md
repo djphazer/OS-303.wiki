@@ -95,6 +95,8 @@ Hold `FUNCTION` + press `CLEAR` for the global config menu. Each of the 8 patter
 Press `FUNCTION` to exit.
 
 ## Quantizer Menu
-In either **Play Mode**, Hold `FUNCTION` + press `PITCH` for the quantizer menu. The 12 pitch keys/LEDs can be used to enable/disable each semitone. (The 13th key has no effect.) Pattern steps will round down to the nearest enabled pitch.
+In either **Play Mode**, Hold `FUNCTION` + press `PITCH` for the quantizer menu. The 12 pitch keys/LEDs can be used to enable/disable each semitone. (The 13th key has no effect.)
+
+Pitch steps will round down to the nearest enabled pitch. Quantization happens before global Transpose, so Transpose shifts the root note of the scale.
 
 Press `FUNCTION` to exit.

@@ -11,11 +11,12 @@ TODO
 ## Pattern Write
 TODO
 
-## Track Play
-TODO
+## Track Play / Write
+You can compose chains of pattern in either Track Play or Write mode. They will only be saved in Write Mode (or if you switch to Write Mode and back after making edits).
 
-## Track Write
-TODO
+To clear the current chain, hold CLEAR + press BACK.
+
+To sequence a chain, hold FUNCTION and press the pattern select buttons, using A and B to switch sections as needed. Pressing one pattern key multiple times automatically adds up to 16 repeats, indicated as a 4-bit binary number by the LEDs of the C#/D#/E#/F# keys.
 
 # Config Menus
 

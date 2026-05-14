@@ -14,16 +14,22 @@ _Clocked Pattern Change_: If you switch patterns while the clock is running, the
 
 ## Pattern Write
 In Write Mode, you can modify the current pattern in several ways. The familiar 303 sequencer programming functions are here:
-* Hold FUNCTION + press the STEP button (aka DOWN) to tap in the number of steps.
-  - You can also hold FUNCTION + use the pitch keys to set the length directly.
-* Press PITCH to enter PITCH MODE; use pitched keys and modifiers to enter or edit Pitch steps.
-* Press TIME to enter TIME MODE; use the Time keys (aka UP/DOWN/ACCENT/SLIDE) to enter or edit Time steps.
-* Press FUNCTION to exit either PITCH or TIME mode.
-* Press TAP or BACK to advance the sequence with the clock stopped; hold to make edits in PITCH or TIME mode.
+
+Buttons | Action
+-- | --
+Hold FUNCTION + press the STEP button (aka DOWN) | Tap in the number of steps
+Hold FUNCTION + the pitch keys | Set the length directly
+Press PITCH | Enter PITCH MODE; PITCH LED glows solid; use pitched keys and modifiers to enter or edit Pitch steps.
+Press TIME | Enter TIME MODE; TIME LED glows solid; use the Time keys (aka UP/DOWN/ACCENT/SLIDE) to enter or edit Time steps.
+Press FUNCTION | Exit either PITCH or TIME mode; NORMAL MODE LED glows solid.
+Press TAP or BACK | Advance the sequence with the clock stopped; hold to make edits in PITCH or TIME mode.
 
 There are currently two actions for generating random patterns:
-* Hold CLEAR + press PITCH - fill all pitch steps with random data
-* Hold CLEAR + press TIME - fill all time steps with random data
+
+Buttons | Action
+-- | --
+Hold CLEAR + press PITCH | fill all pitch steps with random data
+Hold CLEAR + press TIME | fill all time steps with random data
 
 After randomizing, you can use live-edits to refine the pattern in each mode...
 
@@ -31,18 +37,23 @@ After randomizing, you can use live-edits to refine the pattern in each mode...
 For Time steps, the 3 familiar options are here: DOWN=Note, UP=Tie, and ACCENT=Rest
 There is also a 4th option: SLIDE=Ratchet, which acts like a Note, but retriggered as a fast triplet.
 
-* Press DOWN - Enter a Note step and advance
-* Press UP - Enter a Tie step and advance
-* Press ACCENT - Enter a Rest step and advance
-* Press SLIDE - Enter a Ratchet step and advance
+Buttons | Action
+-- | --
+Press DOWN | Enter a Note step
+Press UP | Enter a Tie step
+Press ACCENT | Enter a Rest step
+Press SLIDE | Enter a Ratchet step
 
 With the clock stopped, holding TAP enables you to edit a specific step. With the clock running, you can edit steps in real time.
 
 There are a few ways to clear or reset certain steps:
-* Hold CLEAR + press DOWN (Note) - change all steps to Rests, clearing the pattern.
-* Hold CLEAR + press UP (Tie) - change all Ties to Rests.
-* Hold CLEAR + press ACCENT (Rest) - change all Rests to Notes.
-* Hold CLEAR + press SLIDE (Ratchet) - change all Ratchets to Notes.
+
+Buttons | Action
+-- | --
+Hold CLEAR + press DOWN (Note) | change all steps to Rests, clearing the pattern.
+Hold CLEAR + press UP (Tie) | change all Ties to Rests.
+Hold CLEAR + press ACCENT (Rest) | change all Rests to Notes.
+Hold CLEAR + press SLIDE (Ratchet) | change all Ratchets to Notes.
 
 ### PITCH Mode
 Use the 13 pitch keys to enter notes, optionally holding DOWN/UP/ACCENT/SLIDE for modifiers.
@@ -50,8 +61,10 @@ Use the 13 pitch keys to enter notes, optionally holding DOWN/UP/ACCENT/SLIDE fo
 As with TIME mode, you can hold TAP to edit steps with the clock stopped, or make live edits with the clock running.
 
 To reset certain flags for the whole pattern:
-* Hold CLEAR + press ACCENT to clear all Accents in the pattern.
-* Hold CLEAR + press SLIDE to clear all Slides in the pattern.
+Buttons | Action
+-- | --
+Hold CLEAR + press ACCENT | clear all Accents in the pattern.
+Hold CLEAR + press SLIDE | clear all Slides in the pattern.
 
 ## Track Play / Write
 You can compose chains of patterns in either Track Play or Write mode. They will only be saved in Write Mode (or if you switch to Write Mode and back after making edits).

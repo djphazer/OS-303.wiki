@@ -24,10 +24,13 @@ Press `TIME` | Enter TIME MODE; `TIME` LED glows solid; use the Time keys (aka `
 Press `FUNCTION` | Exit either PITCH or TIME mode; `NORMAL MODE` LED glows solid.
 Press `TAP` or `BACK` | Advance the sequence with the clock stopped; hold to make edits in PITCH or TIME mode.
 
-There are currently two actions for generating random patterns:
+There are several actions for clearing, copying, or generating patterns:
 
 Buttons | Action
 -- | --
+Hold `CLEAR` + press Pattern slot 1-8 | Clear pattern
+Hold `CLEAR` + press `C#` | Copy current pattern (mark as source for Paste)
+Hold `CLEAR` + press `D#` | Paste into current pattern
 Hold `CLEAR` + press `PITCH` | fill all pitch steps with random data
 Hold `CLEAR` + press `TIME` | fill all time steps with random data
 
@@ -83,7 +86,7 @@ While the clock is running, transpose changes are synced to the beginning of the
 
 ## Global Config
 Hold `FUNCTION` + press `CLEAR` for the global config menu. Each of the 8 pattern select keys/LEDs represents a toggle option:
-1. MIDI Note Receive
+1. MIDI Note Receive (hardcoded to Channel 1)
 2. MIDI Clock Receive
 3. MIDI Note Send (not yet implemented)
 4. MIDI Clock Send
